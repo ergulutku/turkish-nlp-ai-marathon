@@ -4,21 +4,21 @@
 
 ---
 
-## 📌 Overview
+## Overview
 Building reliable AI systems for **Turkish** presents unique challenges due to agglutinative morphology, diacritics (`ç, ğ, ı, ö, ş, ü`), informal spelling, and limited domain-specific benchmarks compared to English.
 
 This repository documents the engineering workflow, data-preparation discipline, evaluation practices, and deployment lessons drawn from national AI and Turkish NLP competitions.
 
 ---
 
-## 🎯 Role & Recognition
+## Role & Recognition
 - **Turkcell Zeka Gücü AI Marathon (May 2024, Istanbul Finals):** Software & AI Lead — **Top 10 national finalist**.
 - **Teknofest Turkish Natural Language Processing (2024–2025):** Team Captain & primary Software Lead (*NDB AI* entry).
 - **Focus Areas:** Text preprocessing, reproducible validation, baseline-to-iteration modeling, error analysis, and timed jury demo readiness.
 
 ---
 
-## ⚙️ End-to-End ML / NLP Workflow
+## End-to-End ML / NLP Workflow
 
 | Stage | Key Practices | Goal |
 | :--- | :--- | :--- |
@@ -30,7 +30,7 @@ This repository documents the engineering workflow, data-preparation discipline,
 
 ---
 
-## 🧩 Illustrative Evaluation Flow (Pseudo-Code)
+## Illustrative Evaluation Flow (Pseudo-Code)
 
 ```python
 # Conceptual preprocessing and inference pipeline (illustrative only)
